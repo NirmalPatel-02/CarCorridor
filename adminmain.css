@@ -1,0 +1,210 @@
+#title{
+    font-family: 'Trebuchet MS';
+    display: flex;
+    position: absolute;
+    left: 5%;
+    top: 25px;
+}
+#nevimage{
+    height: 135px;
+    margin-top: -10px;
+    padding-top: 10px;
+    margin-left: -10px;
+    margin-right: -8px;
+    background-color: rgb(39, 39, 39);
+    color: white;
+}
+#nevbar{
+    display: flex;
+}
+#panel{
+    background-color: rgb(95, 180, 255);
+    width: 220px;
+    height: 594px;
+    margin-bottom: -100px;
+    margin-left: -10px;
+    text-align: center;
+    border-right: 1px solid rgb(255, 255, 255);
+}
+#manageuser,#oldcars,#newcars,#reports{
+    width: 220px;
+    height: 50px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode';
+    font-size: large;
+    background: transparent;
+    border: 0px;
+    border-bottom: 1px solid rgb(255, 255, 255);
+    font-weight: bold;
+    color: white;
+}
+#manageuser:hover,#oldcars:hover,#newcars:hover,#reports:hover{
+    background-color: rgb(255, 255, 255);
+    color:rgb(95, 180, 255);
+    font-weight: bold;
+}
+#search{
+    width: 1000px;
+    height: 30px;
+    position:absolute;
+    top: 180px;
+    left: 370px;
+}
+#searchbox{
+    width: 870px;
+    height: 20px;
+    position:relative;
+    /* top: 180px;
+    left: 400px; */
+    min-height: 25px;
+    min-width: 600px;
+    border: 1px solid black;
+    border-radius: 3px;
+    color: gray;
+    font-weight: bold;
+}
+#searchbutton{
+    width: 120px;
+    height: 30px;
+    position:relative;
+    background-color: rgb(123, 213, 243);
+    border: 0px;
+    border-radius: 3px;
+    font-weight: bold;
+    color: white;
+}
+#searchbutton:hover{
+    transform: scale(1.05);
+}
+#display{
+    width: 1020px;
+    height: 480px;
+    border:0px solid black;
+    position:absolute;
+    top: 240px;
+    left: 370px;
+    font-family:Tahoma;
+    overflow-y: scroll;
+}
+#line{
+    width: 995px;
+    height: 30px;
+    border: 1px solid black;
+    border-radius: 5px;
+    display: flex;
+    margin-top: 5px;
+}
+#numberframe{
+    width:30px;
+    height: 20px;
+    border: 0px solid black;
+    margin-top: 4px;
+    margin-left: 10px;
+}
+#nameframe{
+    width: 200px;
+    height: 20px;
+    border: 0px solid black;
+    margin-top: 4px;
+    margin-left: 10px;
+}
+#emailframe{
+    width: 320px;
+    height: 20px;
+    border: 0px solid black;
+    margin-top: 4px;
+    margin-left: 10px;
+}
+#mobileframe{
+    width: 150px;
+    height: 20px;
+    border: 0px solid black;
+    margin-top: 4px;
+    margin-left: 10px;
+}
+#cityframe{
+    width: 150px;
+    height: 20px;
+    border: 0px solid black;
+    margin-top: 4px;
+    margin-left: 10px;
+}
+#block{
+    width: 70px;
+    height: 20px;
+    border: 1px solid black;
+    margin-top: 4px;
+    margin-left: 10px;
+    border: 0px;
+    border-radius: 2px;
+    background-color: lightcoral;
+    font-weight: bold;
+    color: white;
+}
+#block:hover{
+    transform: scale(1.05);
+}
+#profilebox{
+    display: block;
+    position: absolute;
+    top: 45px;
+    left: 90%;
+    font-family: 'Trebuchet MS';
+    z-index: 2;
+}
+#Profile{
+    width: 40px;
+    height: 40px;
+    border-radius: 50px;
+    border: 0px;
+    box-shadow: 0px 0px 4px;
+    background-image: url('ZProfile.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    z-index: 2;
+}
+#Account{
+    display: block;
+    width:  200px;
+    height: auto;
+    background-color: rgb(255, 255, 255);
+    position: absolute;
+    left: -80px;
+    border-radius: 5px;
+    border: solid black 2px;
+    text-align: left;
+    box-shadow: 0px 0px 5px;
+    visibility: hidden;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 5px;
+    padding-right: 5px;
+    z-index: 2;
+}
+#profilebox:hover #Account{
+    visibility: visible;
+    z-index: 2;
+}
+#usernameText,#emailText{
+    font-family: Arial;
+}
+#username,#email{
+    border:2px black solid;
+    overflow:auto;
+    border-radius: 3px;
+    padding: 2px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+#logout{
+    position: relative;
+    left: 30%;
+    margin-top: 10px;
+    height: 30px;
+    width: 80px;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: lightblue;
+    font-weight: 600;
+    border-radius: 5px;
+}
+#logout:hover{
+    transform: scale(1.06);
+}

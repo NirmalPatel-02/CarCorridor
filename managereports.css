@@ -1,0 +1,139 @@
+#title{
+    font-family: 'Trebuchet MS';
+    display: flex;
+    position: absolute;
+    left: 5%;
+    top: 25px;
+}
+#nevimage{
+    height: 135px;
+    margin-top: -10px;
+    padding-top: 10px;
+    margin-left: -10px;
+    margin-right: -8px;
+    background-color: rgb(39, 39, 39);
+    color: white;
+}
+#nevbar{
+    display: flex;
+}
+#panel{
+    background-color: rgb(95, 180, 255);
+    width: 220px;
+    height: 594px;
+    margin-bottom: -100px;
+    margin-left: -10px;
+    text-align: center;
+    border-right: 1px solid rgb(255, 255, 255);
+}
+#manageuser,#oldcars,#newcars,#reports{
+    width: 220px;
+    height: 50px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode';
+    font-size: large;
+    background: transparent;
+    border: 0px;
+    border-bottom: 1px solid rgb(255, 255, 255);
+    font-weight: bold;
+    color: white;
+}
+#manageuser:hover,#oldcars:hover,#newcars:hover,#reports:hover{
+    background-color: rgb(255, 255, 255);
+    color:rgb(95, 180, 255);
+    font-weight: bold;
+}
+#search{
+    width: 900px;
+    height: 30px;
+    position:absolute;
+    top: 180px;
+    left: 400px;
+}
+#searchbox{
+    width: 760px;
+    height: 20px;
+    position:relative;
+    /* top: 180px;
+    left: 400px; */
+    min-height: 25px;
+    min-width: 600px;
+    border: 1px solid black;
+    border-radius: 3px;
+    color: gray;
+    font-weight: bold;
+}
+#searchbutton{
+    width: 120px;
+    height: 30px;
+    position:relative;
+    background-color: rgb(123, 213, 243);
+    border: 0px;
+    border-radius: 3px;
+    font-weight: bold;
+    color: white;
+}
+#searchbutton:hover{
+    transform: scale(1.05);
+}
+#display{
+    width: 920px;
+    height: 480px;
+    border:0px solid black;
+    position:absolute;
+    top: 240px;
+    left: 400px;
+    font-family:Tahoma;
+    overflow-y: scroll;
+}
+#line{
+    width: 890px;
+    height: 80px;
+    border: 2px solid black;
+    border-radius: 5px;
+    margin-top: 5px;
+}
+#numberframe{
+    width: 30px;
+    height: 20px;
+    border: 0px solid black;
+    margin-top: 4px;
+    margin-left: 10px;
+}
+#senderframe{
+    width: 150px;
+    height: 20px;
+    border: 0px solid black;
+    margin-top: 4px;
+    margin-left: 10px;
+}
+#nameframe{
+    width: 1000px;
+    height: 20px;
+    border: 0px solid black;
+    margin-top: 4px;
+    margin-left: 0px;
+}
+#emailframe{
+    width: 755px;
+    height: 40px;
+    border: 0.2px solid rgb(101, 101, 101);
+    border-radius: 2px;
+    margin-top: 4px;
+    margin-left: 10px;
+    overflow-y: scroll;
+}
+#block{
+    width: 100px;
+    height: 40px;
+    border: 1px solid black;
+    margin-top: 4px;
+    margin-left: 20px;
+    border: 0px;
+    border-radius: 2px;
+    background-color: lightcoral;
+    font-weight: bold;
+    color: white;
+}
+#block:hover{
+    transform: scale(1.05);
+}

@@ -1,0 +1,104 @@
+#title{
+    font-family: 'Trebuchet MS';
+    display: flex;
+    position: absolute;
+    left: 5%;
+    top: 25px;
+}
+#nevimage{
+    height: 135px;
+    margin-top: -10px;
+    padding-top: 10px;
+    margin-left: -10px;
+    margin-right: -8px;
+    background-color: rgb(39, 39, 39);
+    color: white;
+}
+#nevbar{
+    display: flex;
+}
+#panel{
+    background-color: rgb(95, 180, 255);
+    width: 220px;
+    height: 670px;
+    margin-bottom: -100px;
+    margin-left: -10px;
+    text-align: center;
+    border-right: 1px solid rgb(255, 255, 255);
+}
+#manageuser,#oldcars,#newcars,#reports{
+    width: 220px;
+    height: 50px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode';
+    font-size: large;
+    background: transparent;
+    border: 0px;
+    border-bottom: 1px solid rgb(255, 255, 255);
+    font-weight: bold;
+    color: white;
+}
+#manageuser:hover,#oldcars:hover,#newcars:hover,#reports:hover{
+    background-color: rgb(255, 255, 255);
+    color:rgb(95, 180, 255);
+    font-weight: bold;
+}
+#search{
+    width: 900px;
+    height: 30px;
+    position:absolute;
+    top: 180px;
+    left: 400px;
+}
+#searchbox{
+    width: 760px;
+    height: 20px;
+    position:relative;
+    /* top: 180px;
+    left: 400px; */
+    min-height: 25px;
+    min-width: 600px;
+    border: 1px solid black;
+    border-radius: 3px;
+    color: gray;
+    font-weight: bold;
+}
+#display{
+    width: 920px;
+    height: 550px;
+    border: 0px solid black;
+    position: absolute;
+    top: 200px;
+    left: 400px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+#brandtext,#carnametext,#imagetext,#fueltext,#pricetext{
+    margin-left: 200px;
+}
+.allinput{
+    left: 500px;
+    position: absolute;
+    width: 220px;
+}
+#checkbutton{
+    position:relative;
+    top: 25px;
+    left: -125px;
+    width: 522px;
+    height: 25px;
+    background-color: lightblue;
+    border: 0px;
+    font-weight: bold;
+}
+#button{
+    position:relative;
+    top: 0px;
+    left: 200px;
+    width: 522px;
+    height: 25px;
+    background-color: lightcoral;
+    border: 0px;
+    font-weight: bold;
+}
+#checkbutton:hover,#button:hover{
+    transform: scale(1.05);
+}
